@@ -15,6 +15,9 @@ Graceful degradation is afschalen van complexiteit om tot website te komen die d
 - Door gebruik te maken van PE kun je gebruikers zekerheid geven dat de user-agents de ervaring ondersteund die zij verwachten op jouw website met de meeste user-agents. 
 
 
+Bronnen:
+Smashingmagazine. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
 
 
 
